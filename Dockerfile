@@ -1,7 +1,7 @@
 # Copyright 2025 The CHPs-dev Authors
 # SPDX-License-Identifier: Apache-2.0
 
-FROM cgr.dev/chainguard/docker-dind:latest-dev@sha256:04488efc2b83ecbcacfb2e24022321d901d2d32bae348e82bac4ec9f3599a728
+FROM cgr.dev/chainguard/docker-dind:latest-dev@sha256:00a8b3f1f876b29b02aa9f71eec587e2b6f9048bd0166fd68fca410f8afeacdb
 
 LABEL org.opencontainers.image.source="https://github.com/chps-dev/chps-scorer"
 
